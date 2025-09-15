@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tanay.portfolio.io/static/css/main.53661a4a.css",
+    "main.js": "/tanay.portfolio.io/static/js/main.ea481032.js",
+    "index.html": "/tanay.portfolio.io/index.html",
+    "main.53661a4a.css.map": "/tanay.portfolio.io/static/css/main.53661a4a.css.map",
+    "main.ea481032.js.map": "/tanay.portfolio.io/static/js/main.ea481032.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.53661a4a.css",
+    "static/js/main.ea481032.js"
+  ]
+}
